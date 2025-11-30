@@ -1,4 +1,4 @@
-const host = "https://expensetracker-y5d5.onrender.com";
+const host = "https://expense-tracker-backend-s64v.onrender.com";
 
 export const setAvatarAPI = `${host}/api/auth/setAvatar`;
 export const registerAPI = `${host}/api/auth/register`;
